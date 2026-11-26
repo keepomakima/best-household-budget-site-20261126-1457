@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKeluarga — Dashboard Anggaran Rumah Tangga</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-page="dashboard">
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <h1><a href="index.html">DompetKeluarga</a></h1>
+      <span class="tagline">Anggaran rumah tangga Keluarga Andi &amp; Sari</span>
+      <span class="month-badge">November 2026</span>
+    </div>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="index.html" class="active">Dashboard</a>
+      <a href="pemasukan.html">Pemasukan</a>
+      <a href="pengeluaran.html">Pengeluaran</a>
+      <a href="anggaran.html">Anggaran</a>
+      <a href="tagihan.html">Tagihan</a>
+      <a href="tabungan.html">Tabungan</a>
+      <a href="laporan.html">Laporan</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <h2>Dashboard — November 2026</h2>
+      <p>Ringkasan keuangan keluarga bulan berjalan: pemasukan Rp24.185.000, pengeluaran Rp12.896.000, sisa Rp11.289.000. Semua angka dihitung dari transaksi yang sama di semua halaman.</p>
+    </div>
+    <div class="grid stats">
+      <div id="stat-income"></div>
+      <div id="stat-expense"></div>
+      <div id="stat-remaining"></div>
+      <div id="stat-saved"></div>
+    </div>
+    <div class="grid two-col" style="margin-top:16px">
+      <section class="card">
+        <h3>Pengeluaran per kategori</h3>
+        <div id="chart-categories"></div>
+        <p class="small muted">Makanan paling besar (Rp4.027.000), diikuti Hunian (Rp3.125.000) dan Tagihan (Rp1.928.000).</p>
+      </section>
+      <section class="card">
+        <h3>Tagihan jatuh tempo dekat</h3>
+        <div class="table-wrap" id="upcoming-bills"></div>
+        <p class="small"><a href="tagihan.html">Lihat semua tagihan &rarr;</a></p>
+      </section>
+    </div>
+    <div class="grid two-col" style="margin-top:16px">
+      <section class="card">
+        <h3>Transaksi terbaru</h3>
+        <div class="table-wrap" id="recent-txns"></div>
+        <p class="small"><a href="pengeluaran.html">Lihat semua pengeluaran &rarr;</a></p>
+      </section>
+      <section class="card">
+        <h3>Anggaran bulan ini</h3>
+        <div id="budget-snapshot"></div>
+        <p class="small"><a href="anggaran.html">Atur batas anggaran &rarr;</a></p>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>DompetKeluarga — situs anggaran rumah tangga, data tersimpan di perangkat ini.</span>
+    <span>Bulan berjalan: November 2026</span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tagihan — DompetKeluarga</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-page="tagihan">
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <h1><a href="index.html">DompetKeluarga</a></h1>
+      <span class="tagline">Anggaran rumah tangga Keluarga Andi &amp; Sari</span>
+      <span class="month-badge">November 2026</span>
+    </div>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="index.html">Dashboard</a>
+      <a href="pemasukan.html">Pemasukan</a>
+      <a href="pengeluaran.html">Pengeluaran</a>
+      <a href="anggaran.html">Anggaran</a>
+      <a href="tagihan.html" class="active">Tagihan</a>
+      <a href="tabungan.html">Tabungan</a>
+      <a href="laporan.html">Laporan</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <h2>Tagihan &amp; Jadwal</h2>
+      <p>Tagihan rutin keluarga beserta tanggal jatuh tempo. Menandai lunas langsung mencatat pembayarannya ke pengeluaran kategori Tagihan; membatalkannya menghapus catatan itu.</p>
+    </div>
+    <p class="notice" id="bill-notice" aria-live="polite"></p>
+    <div class="grid stats" style="margin-bottom:16px">
+      <div class="card stat"><div class="label">Total tagihan</div><div class="value" id="bills-total">Rp4.287.000</div><div class="sub" id="bills-count">6 lunas dari 10 tagihan</div></div>
+      <div class="card stat"><div class="label">Sudah dibayar</div><div class="value good" id="bills-paid">Rp1.928.000</div><div class="sub">Tercatat di pengeluaran Tagihan</div></div>
+      <div class="card stat"><div class="label">Belum dibayar</div><div class="value warn" id="bills-unpaid">Rp2.359.000</div><div class="sub">Termasuk cicilan motor Rp1.275.000</div></div>
+      <div class="card stat"><div class="label">Jatuh tempo terdekat</div><div class="value">25 Nov</div><div class="sub">Cicilan motor Rp1.275.000</div></div>
+    </div>
+    <section class="card">
+      <h3>Semua tagihan</h3>
+      <div class="table-wrap" id="bill-list">
+        <table>
+          <thead><tr><th>Tagihan</th><th>Jatuh tempo</th><th class="num">Jumlah</th><th>Dibayar</th><th>Status</th><th></th></tr></thead>
+          <tbody id="bill-rows"></tbody>
+        </table>
+      </div>
+      <p class="small muted">Tagihan lunas bulan ini (Rp1.928.000) sama dengan total transaksi kategori Tagihan di halaman Pengeluaran.</p>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>DompetKeluarga — situs anggaran rumah tangga, data tersimpan di perangkat ini.</span>
+    <span>Bulan berjalan: November 2026</span>
+  </div>
+</footer>
+</body>
+</html>

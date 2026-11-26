@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabungan — DompetKeluarga</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-page="tabungan">
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <h1><a href="index.html">DompetKeluarga</a></h1>
+      <span class="tagline">Anggaran rumah tangga Keluarga Andi &amp; Sari</span>
+      <span class="month-badge">November 2026</span>
+    </div>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="index.html">Dashboard</a>
+      <a href="pemasukan.html">Pemasukan</a>
+      <a href="pengeluaran.html">Pengeluaran</a>
+      <a href="anggaran.html">Anggaran</a>
+      <a href="tagihan.html">Tagihan</a>
+      <a href="tabungan.html" class="active">Tabungan</a>
+      <a href="laporan.html">Laporan</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <h2>Tabungan &amp; Target</h2>
+      <p>Tiga celengan keluarga dengan progres menuju target. Tambah setoran — saldo dan persentase target langsung naik.</p>
+    </div>
+    <p class="notice" id="goal-notice" aria-live="polite"></p>
+    <div class="grid stats" style="margin-bottom:16px">
+      <div class="card stat"><div class="label">Total tabungan</div><div class="value good" id="goals-total">Rp88.350.000</div><div class="sub">3 target aktif</div></div>
+      <div class="card stat"><div class="label">Setoran November</div><div class="value" id="goals-deposits">Rp6.000.000</div><div class="sub">3 setoran bulan ini</div></div>
+      <div class="card stat"><div class="label">Paling dekat target</div><div class="value">Dana Darurat 66%</div><div class="sub">Kurang Rp17.250.000 lagi</div></div>
+      <div class="card stat"><div class="label">Sisa yang bisa ditabung</div><div class="value">Rp5.289.000</div><div class="sub">Sisa anggaran setelah setoran November</div></div>
+    </div>
+    <div class="grid three-col" id="goal-cards" style="margin-bottom:16px"></div>
+    <div class="grid two-col">
+      <section class="card">
+        <h3>Riwayat setoran November</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Tanggal</th><th>Target</th><th class="num">Jumlah</th></tr></thead>
+            <tbody id="deposit-rows"></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Tambah setoran</h3>
+        <form class="add-form" id="add-deposit-form">
+          <div><label for="deposit-goal">Target tabungan</label>
+            <select id="deposit-goal" name="goal">
+              <option value="goal-1">Dana Darurat</option>
+              <option value="goal-2">Liburan Keluarga</option>
+              <option value="goal-3">DP Rumah</option>
+            </select>
+          </div>
+          <div><label for="deposit-amount">Jumlah setoran (Rp)</label><input id="deposit-amount" name="amount" type="number" min="10000" step="10000" placeholder="500000" required></div>
+          <div><label for="deposit-date">Tanggal</label><input id="deposit-date" name="date" type="date" value="2026-11-26" required></div>
+          <div><button type="submit">Simpan setoran</button></div>
+        </form>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>DompetKeluarga — situs anggaran rumah tangga, data tersimpan di perangkat ini.</span>
+    <span>Bulan berjalan: November 2026</span>
+  </div>
+</footer>
+</body>
+</html>

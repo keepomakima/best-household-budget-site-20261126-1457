@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anggaran — DompetKeluarga</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-page="anggaran">
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <h1><a href="index.html">DompetKeluarga</a></h1>
+      <span class="tagline">Anggaran rumah tangga Keluarga Andi &amp; Sari</span>
+      <span class="month-badge">November 2026</span>
+    </div>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="index.html">Dashboard</a>
+      <a href="pemasukan.html">Pemasukan</a>
+      <a href="pengeluaran.html">Pengeluaran</a>
+      <a href="anggaran.html" class="active">Anggaran</a>
+      <a href="tagihan.html">Tagihan</a>
+      <a href="tabungan.html">Tabungan</a>
+      <a href="laporan.html">Laporan</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <h2>Anggaran per kategori</h2>
+      <p>Batas belanja November 2026 untuk 8 kategori. Ubah batasnya — bilah progres dan sisa anggaran langsung menyesuaikan dengan pemakaian nyata bulan ini.</p>
+    </div>
+    <div class="grid stats" style="margin-bottom:16px">
+      <div class="card stat"><div class="label">Total anggaran</div><div class="value" id="budget-total">Rp16.300.000</div><div class="sub">8 kategori</div></div>
+      <div class="card stat"><div class="label">Sudah terpakai</div><div class="value" id="budget-spent">Rp12.896.000</div><div class="sub">79% dari total anggaran</div></div>
+      <div class="card stat"><div class="label">Sisa anggaran</div><div class="value good" id="budget-remaining">Rp3.404.000</div><div class="sub">Untuk 4 hari tersisa di November</div></div>
+      <div class="card stat"><div class="label">Paling mendekati batas</div><div class="value warn">Hunian 98%</div><div class="sub">Rp3.125.000 dari Rp3.200.000</div></div>
+    </div>
+    <div class="grid three-col" id="budget-cards"></div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>DompetKeluarga — situs anggaran rumah tangga, data tersimpan di perangkat ini.</span>
+    <span>Bulan berjalan: November 2026</span>
+  </div>
+</footer>
+</body>
+</html>

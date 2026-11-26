@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pengeluaran — DompetKeluarga</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-page="pengeluaran">
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <h1><a href="index.html">DompetKeluarga</a></h1>
+      <span class="tagline">Anggaran rumah tangga Keluarga Andi &amp; Sari</span>
+      <span class="month-badge">November 2026</span>
+    </div>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="index.html">Dashboard</a>
+      <a href="pemasukan.html">Pemasukan</a>
+      <a href="pengeluaran.html" class="active">Pengeluaran</a>
+      <a href="anggaran.html">Anggaran</a>
+      <a href="tagihan.html">Tagihan</a>
+      <a href="tabungan.html">Tabungan</a>
+      <a href="laporan.html">Laporan</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <h2>Pengeluaran</h2>
+      <p>43 transaksi November 2026 senilai Rp12.896.000. Saring per kategori, urutkan, tambah, ubah, atau hapus transaksi — total, grafik dashboard, dan anggaran ikut berubah.</p>
+    </div>
+    <p class="notice" id="expense-notice" aria-live="polite"></p>
+    <div class="grid stats" style="margin-bottom:16px">
+      <div class="card stat"><div class="label">Total pengeluaran</div><div class="value" id="expense-total">Rp12.896.000</div><div class="sub" id="expense-count">43 dari 43 transaksi</div></div>
+      <div class="card stat"><div class="label">Kategori terbesar</div><div class="value">Rp4.027.000</div><div class="sub">Makanan — 31% dari pengeluaran</div></div>
+      <div class="card stat"><div class="label">Rata-rata per hari</div><div class="value">Rp496.000</div><div class="sub">26 hari pertama November</div></div>
+      <div class="card stat"><div class="label">Sisa dari pemasukan</div><div class="value good">Rp11.289.000</div><div class="sub">47% pemasukan belum terpakai</div></div>
+    </div>
+    <div class="toolbar">
+      <div class="field"><label for="filter-category">Saring kategori</label>
+        <select id="filter-category">
+          <option value="semua">Semua kategori</option>
+          <option value="makanan">Makanan</option>
+          <option value="transport">Transport</option>
+          <option value="hunian">Hunian</option>
+          <option value="tagihan">Tagihan</option>
+          <option value="hiburan">Hiburan</option>
+          <option value="kesehatan">Kesehatan</option>
+          <option value="pendidikan">Pendidikan</option>
+          <option value="lainnya">Lainnya</option>
+        </select>
+      </div>
+      <div class="field"><label for="sort-txn">Urutkan</label>
+        <select id="sort-txn">
+          <option value="tanggal-desc">Tanggal terbaru</option>
+          <option value="tanggal-asc">Tanggal terlama</option>
+          <option value="jumlah-desc">Jumlah terbesar</option>
+          <option value="jumlah-asc">Jumlah terkecil</option>
+        </select>
+      </div>
+    </div>
+    <div class="grid two-col">
+      <section class="card">
+        <h3>Daftar transaksi</h3>
+        <div class="table-wrap" id="expense-list">
+          <table>
+            <thead><tr><th>Tanggal</th><th>Keterangan</th><th>Kategori</th><th class="num">Jumlah</th><th></th></tr></thead>
+            <tbody id="expense-rows"></tbody>
+            <tfoot><tr class="total"><td colspan="3">Total tampil</td><td class="num" id="expense-sum">Rp12.896.000</td><td></td></tr></tfoot>
+          </table>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Tambah / ubah transaksi</h3>
+        <form class="add-form" id="add-txn-form">
+          <div><label for="txn-desc">Keterangan</label><input id="txn-desc" name="desc" type="text" placeholder="cth. Belanja mingguan" required></div>
+          <div><label for="txn-category">Kategori</label>
+            <select id="txn-category" name="category">
+              <option value="makanan">Makanan</option>
+              <option value="transport">Transport</option>
+              <option value="hunian">Hunian</option>
+              <option value="tagihan">Tagihan</option>
+              <option value="hiburan">Hiburan</option>
+              <option value="kesehatan">Kesehatan</option>
+              <option value="pendidikan">Pendidikan</option>
+              <option value="lainnya">Lainnya</option>
+            </select>
+          </div>
+          <div><label for="txn-amount">Jumlah (Rp)</label><input id="txn-amount" name="amount" type="number" min="1000" step="1000" placeholder="250000" required></div>
+          <div><label for="txn-date">Tanggal</label><input id="txn-date" name="date" type="date" value="2026-11-26" required></div>
+          <div><button type="submit" id="txn-submit">Tambah transaksi</button> <button type="button" class="secondary" id="txn-cancel" hidden>Batalkan ubah</button></div>
+        </form>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>DompetKeluarga — situs anggaran rumah tangga, data tersimpan di perangkat ini.</span>
+    <span>Bulan berjalan: November 2026</span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laporan — DompetKeluarga</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-page="laporan">
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <h1><a href="index.html">DompetKeluarga</a></h1>
+      <span class="tagline">Anggaran rumah tangga Keluarga Andi &amp; Sari</span>
+      <span class="month-badge">November 2026</span>
+    </div>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="index.html">Dashboard</a>
+      <a href="pemasukan.html">Pemasukan</a>
+      <a href="pengeluaran.html">Pengeluaran</a>
+      <a href="anggaran.html">Anggaran</a>
+      <a href="tagihan.html">Tagihan</a>
+      <a href="tabungan.html">Tabungan</a>
+      <a href="laporan.html" class="active">Laporan</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <h2>Laporan bulanan</h2>
+      <p>Tren pemasukan dan pengeluaran Juni–November 2026 dan perbandingan antar kategori. Pilih bulan untuk melihat rinciannya.</p>
+    </div>
+    <div class="toolbar">
+      <div class="field"><label for="month-select">Pilih bulan</label><select id="month-select"></select></div>
+    </div>
+    <div class="grid stats" style="margin-bottom:16px">
+      <div class="card stat"><div class="label">Pemasukan bulan ini</div><div class="value good" id="report-income">Rp24.185.000</div><div class="sub">Bulan yang dipilih</div></div>
+      <div class="card stat"><div class="label">Pengeluaran bulan ini</div><div class="value" id="report-expense">Rp12.896.000</div><div class="sub">Bulan yang dipilih</div></div>
+      <div class="card stat"><div class="label">Sisa bulan ini</div><div class="value good" id="report-remaining">Rp11.289.000</div><div class="sub">Pemasukan dikurangi pengeluaran</div></div>
+      <div class="card stat"><div class="label">Tingkat tabungan</div><div class="value" id="report-rate">47%</div><div class="sub">Sisa dibagi pemasukan</div></div>
+    </div>
+    <section class="card" style="margin-bottom:16px">
+      <h3>Tren 6 bulan — pemasukan vs pengeluaran</h3>
+      <div id="chart-trend"></div>
+      <div class="legend"><span><span class="dot" style="background:#0f766e"></span>Pemasukan</span><span><span class="dot" style="background:#d97706"></span>Pengeluaran</span></div>
+    </section>
+    <section class="card">
+      <h3>Perbandingan kategori</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Kategori</th><th class="num">Pengeluaran</th><th class="num">Bagian</th><th class="num">Anggaran</th></tr></thead>
+          <tbody id="report-rows"></tbody>
+        </table>
+      </div>
+      <p class="small" id="report-insight"></p>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>DompetKeluarga — situs anggaran rumah tangga, data tersimpan di perangkat ini.</span>
+    <span>Bulan berjalan: November 2026</span>
+  </div>
+</footer>
+</body>
+</html>
