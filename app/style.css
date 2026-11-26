@@ -136,6 +136,7 @@ button.small { padding: 5px 10px; font-size: 0.88rem; }
 }
 @media (max-width: 560px) {
   .header-inner, .wrap { padding: 0 14px; }
+  .mainnav { flex-wrap: wrap; overflow-x: visible; }
   .brand h1 { font-size: 1.35rem; }
   .month-badge { margin-left: 0; }
   .stat .value { font-size: 1.3rem; }
